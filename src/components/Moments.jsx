@@ -85,6 +85,7 @@ export default function Moments() {
           ))}
         </div>
       </div>
+      {wedding.hashtag && <p className="hashtag reveal">{wedding.hashtag}</p>}
 
       {open !== null && (
         <div

@@ -13,6 +13,7 @@ export const wedding = {
 
   // Put photos in public/images/moments and list them here.
   moments: [1, 2, 3, 4, 5].map((n) => `/images/moments/moment-${n}.png`),
+  hashtag: '#KishuKiDishu',
 
   events: [
     {
